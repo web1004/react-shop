@@ -1,0 +1,15 @@
+.product-list{margin-bottom: 30px;}
+.product-list img{width: 100%;}
+
+.won{font-weight: bold;}
+.new{
+  background-color: red;
+  display: inline-block;
+  padding: 3px 6px;
+  color: #fff;
+  border-radius: 30px;
+}
+.choice{
+  font-size: 14px;
+  color: #666;
+}
